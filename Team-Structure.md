@@ -10,9 +10,10 @@ Some of these responsibilities may be shared between teams, and members will not
 This will be covered later, but the idea is for the teams to still remain dynamic.
 
 # Mechanical Team
-The mechanical team will be responsible for the mechanical design aspect of the project. 
-This means they will be responsible for the body of the bot. 
-This includes:
+The mechanical team will be responsible for the mechanical design aspect of the project.   
+Essentially, this means they will be responsible for the "body" of the bot and any moving parts.   
+
+Specifically, this includes:
 - Choosing of materials
 - Defining the build process and workflow
 - Generating CAD models
