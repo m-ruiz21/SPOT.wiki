@@ -52,7 +52,7 @@ It is crucial to maintain robust and thorough documentation. This will not only 
 
 The Github wiki will serve as a comprehensive repository of information and will feature: 
 - **Team Charter**: This document will provide an overview of our team structure, roles, responsibilities, and the methodologies we adhere to.
-- **Technical Documentation**: This section will include:
+- **Technical Documentation**: This will include:
     - **Technical Designs and Explanations**: Detailed descriptions and visual representations of our technical designs, along with clear explanations of how they function.
     - **Reference Guides**: These will include interface references, configuration settings, and any other guides that aid in understanding and using our project's technical aspects.
     - **Quick-start Guides**: If necessary, we will provide guides that offer step-by-step instructions to quickly set up or use certain features of our project.
