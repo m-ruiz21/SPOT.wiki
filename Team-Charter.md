@@ -2,6 +2,9 @@
 The Team Charter will serve as a document to concretely define the team structure and methodologies for the SPOT capstone project.
 
 # Table of Contents
+- [Team Roles](#team-roles)
+- [Documentation Practices](Documentation-practices)
+- [Project Management Methodology](project-management-methodology)
 
 # Team Roles
 ## Overview 
@@ -43,3 +46,8 @@ This might take the form of something like a function that returns an object tha
 The software team will be responsible for the business logic and AI integration aspect of the project.
 
 So essentially deciding the core logic of how the sensor inputs will impact the direction of the robot. 
+
+# Documentation Practices
+In an effort to maintain 
+
+# Project Management Methodology
