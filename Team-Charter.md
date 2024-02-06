@@ -1,3 +1,6 @@
+# Overview
+The Team Charter will serve as a document to concretely define the team structure and methodologies for the SPOT capstone project.
+
 # Table of Contents
 
 # Team Roles
