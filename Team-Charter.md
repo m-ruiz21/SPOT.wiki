@@ -4,7 +4,7 @@ The Team Charter will serve as a document to concretely define the team structur
 # Table of Contents
 - [Team Roles](#team-roles)
 - [Documentation Practices](Documentation-practices)
-- [Project Management Methodology](project-management-methodology)
+- [Project Management Methodology](#project-management-methodology)
 
 # Team Roles
 ## Overview 
