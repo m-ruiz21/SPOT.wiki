@@ -48,6 +48,19 @@ The software team will be responsible for the business logic and AI integration 
 So essentially deciding the core logic of how the sensor inputs will impact the direction of the robot. 
 
 # Documentation Practices
-In an effort to maintain 
+It is crucial to maintain robust and thorough documentation. This will not only minimize start-up time and maintain a smooth progression of our work, but also facilitate the compilation of the final project report. As such, all project-related information will be documented on the GitHub repository wiki.
 
-# Project Management Methodology
+The Github wiki will serve as a comprehensive repository of information and will feature: 
+- **Team Charter**: This document will provide an overview of our team structure, roles, responsibilities, and the methodologies we adhere to.
+- **Technical Documentation**: This section will include:
+    - **Technical Designs and Explanations**: Detailed descriptions and visual representations of our technical designs, along with clear explanations of how they function.
+    - **Reference Guides**: These will include interface references, configuration settings, and any other guides that aid in understanding and using our project's technical aspects.
+    - **Quick-start Guides**: If necessary, we will provide guides that offer step-by-step instructions to quickly set up or use certain features of our project.
+- **References**: We will provide links to any important documents or websites, such as CAD files, product definitions, etc., that are relevant to our project.
+
+# Project Management Approach
+Our project management approach is designed to ensure efficient workflow and clear communication among team members.
+
+- **Milestone Definition**: We will identify major milestones that make up the project. These milestones represent significant stages in the project's lifecycle.
+- **Task Creation and Assignment**: To achieve these milestones, we will create general tasks and assign them on the Github Project Kanban board. Each task will be tagged with the relevant sub-team it pertains to, the assigned individual (if it has been assigned), and will include a concise description or user story. This ensures that everyone is aware of their responsibilities and the tasks' context.
+- **Sprint Cycle and Standups**: The entire team will operate in sprints lasting one week. We believe this timeframe allows for substantial progress while enabling us to adapt to any changes or issues quickly. We will conduct standups on every class day to discuss progress, address any issues, and plan for the next steps. These standups will consist of a general team meeting followed by a sub-team meeting, allowing for both overall coordination and focused discussions.
