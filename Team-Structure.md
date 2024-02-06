@@ -20,7 +20,7 @@ Specifically, this includes:
 - Designing the drive train, any other moving parts, and the physical layout / bed of the electronics inside. 
 
 # Electronics Team
-The electronics team will be responsible for the electrical design as well as integrating those hardware components with the software.\
+The electronics team will be responsible for the electrical design as well as integrating those hardware components with the software.
 
 This includes, but is not limited to:
 - Choosing the necessary sensors
