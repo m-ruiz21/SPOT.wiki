@@ -1,4 +1,4 @@
-# Teams
+# Purpose Statement
 Given the technical necessities of the project, and the short time available, there will be 3 teams, each representing a technical area of the project:
 - Mechanical Team
 - Electronics Team
@@ -9,6 +9,8 @@ The hope is that this will allow us to streamline our efforts by reducing cognit
 
 Some of these responsibilities may be shared between teams, and members will not be entirely isolated to their respective "specialties". 
 This will be covered later, but the idea is for the teams to still remain dynamic.
+
+# Team Definitions
 
 ## Mechanical Team
 The mechanical team will be responsible for the mechanical design aspect of the project.   
