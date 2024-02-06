@@ -20,5 +20,13 @@ Specifically, this includes:
 - Designing the drive train, any other moving parts, and the physical layout / bed of the electronics inside. 
 
 # Electronics Team
+The electronics team will be responsible for the electrical design as well as integrating those hardware components with the software.\
+
+This includes, but is not limited to:
+- Choosing the necessary sensors
+- Create a software interface for the sensors
+
+So, for example, when it comes to the directional tugging mechanism, the electronics team will be responsible for choosing the necessary sensors and creating the software that interprets the output from the sensors in a way that is easily ingestible for the software team.
+This might take the form of something like a function that returns an object that includes the direction and force excreted by the user. 
 
 # Software Team
