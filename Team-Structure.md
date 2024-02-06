@@ -1,14 +1,17 @@
-# Purpose Statement
-Given the technical necessities of the project, and the short time available, there will be 3 teams, each representing a technical area of the project:
+# Table of Contents
+
+
+# Overview 
+The project will consist of three flexible teams or “roles”, each responsible for a different technical aspect of the project:
 - Mechanical Team
 - Electronics Team
 - Software Team
 
-This will allow team members to specialize in their respective area, while still maintaining a general understanding of the project.
-The hope is that this will allow us to streamline our efforts by reducing cognitive overload, excessive context switching, and allowing tasks to be tackled more asynchronously.  
+This division of work will allow us to utilize the skills and expertise of each team member and gain a comprehensive overview of the project. It will also enable us to work more effectively and agilely, as we can minimize distractions, transition between tasks easily, and work concurrently.
 
-Some of these responsibilities may be shared between teams, and members will not be entirely isolated to their respective "specialties". 
-This will be covered later, but the idea is for the teams to still remain dynamic.
+However, this does not imply that the teams will work in isolation. Some tasks will demand collaboration and coordination across teams, and every team member should be aligned with the overall project vision. The team composition will also be dynamic and will adapt to the evolving needs of the project. For instance, if the project requires more mechanical work in the beginning and more software work in the end, the teams will be adjusted accordingly.
+
+To achieve this objective, this document will serve as a guide and a reference for defining and assigning roles throughout the project.
 
 # Team Definitions
 
