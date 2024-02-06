@@ -45,7 +45,7 @@ This might take the form of something like a function that returns an object tha
 ## Software Team
 The software team will be responsible for the business logic and AI integration aspect of the project.
 
-So essentially deciding the core logic of how the sensor inputs will impact the direction of the robot. 
+So essentially deciding the core logic of how the sensor inputs will impact the direction and speed of the robot. 
 
 # Documentation Practices
 It is crucial to maintain robust and thorough documentation. This will not only minimize start-up time and maintain a smooth progression of our work, but also facilitate the compilation of the final project report. As such, all project-related information will be documented on the GitHub repository wiki.
