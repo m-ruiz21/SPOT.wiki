@@ -2,6 +2,7 @@
 - Debian-Based Linux distribution is recommended.
 - Rust 
 - Python 3.11 
+- Arduino IDE
 
 # Installation Steps:
 For all:
@@ -24,3 +25,5 @@ For windows:
 ./SPOT --Setup
 ```
 This pulls the git repo, creates the Python virtual environment, activate environment, install Python dependencies, build Rust library, and (for linux only) install SystemD service.
+
+Then, open src/servo_remote/servo_remote.ino in the Arduino IDE, compile it and upload it to the Arduino.  
