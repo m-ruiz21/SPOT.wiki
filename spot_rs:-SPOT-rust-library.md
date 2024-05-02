@@ -56,10 +56,7 @@ print(grid.width)       # prints width of grid
 
 ## traverse_grid
 ### Description
-Traverses given Euclidean grid using modified A* algorithm with goal of reaching the end of the grid and the reward / heuristic function $$s(node) = min(dist) - \frac{.5 \cdot turns}{len(path)}$$
-where `min(dist)` is the closest it gets to an obstacle in its path and `turns` is non-straight turns (change of direction that's not straight).
-
-Thus, it returns the farthest path that minimizes turns and the distance to an obstacle. 
+Traverses given Euclidean grid using modified A* algorithm with goal of reaching the end of the grid.
 
 ### Arguments
 `grid: list[list[float]]` - Grid to be traversed
